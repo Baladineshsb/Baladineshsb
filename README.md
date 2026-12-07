@@ -37,8 +37,3 @@ I build web and mobile apps, telemetry pipelines and computer vision models. At 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-## GitHub stats
-
-![Bala's GitHub stats](https://github-readme-stats.vercel.app/api?username=Baladineshsb&show_icons=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Baladineshsb&layout=compact&hide_border=true)
